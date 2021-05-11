@@ -1,1 +1,1 @@
-![](https://github.com/DaArtfulDodger/Orka/blob/master/OrkaSchema.pdf)
+[Schema](https://github.com/DaArtfulDodger/Orka/blob/master/OrkaSchema.pdf)
